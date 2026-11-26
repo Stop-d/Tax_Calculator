@@ -2,23 +2,31 @@
 <html lang="ko">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>개인사업자 세금 비서</title>
+  <meta name="claude:viewport-fit-sides" content="cover" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap" />
   <link rel="stylesheet" href="src/style.css" />
 </head>
 <body>
-  <header class="top">
-    <div class="brand">
-      <strong>개인사업자 세금 비서</strong>
-      <span class="sub">일반과세자 · 부가세 · 종합소득세 · 가산세 · 절세 체크</span>
-    </div>
-    <nav id="tabs" role="tablist"></nav>
-  </header>
-  <main id="view"></main>
-  <footer class="foot">
-    <p id="disclaimer"></p>
-    <p>데이터는 이 브라우저(localStorage)에만 저장됩니다. 설정 탭에서 백업 파일을 주기적으로 내려받으세요.</p>
-  </footer>
+  <div class="shell">
+    <aside class="side">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">₩</div>
+        <div><b>개인사업자 세금 비서</b><span>일반과세자 · 업종 3개</span></div>
+      </div>
+      <nav class="menu" id="tabs" role="tablist" aria-label="메뉴"></nav>
+      <div class="side-foot">데이터는 이 브라우저에만 저장됩니다.</div>
+    </aside>
+    <main>
+      <div id="view"></div>
+      <p class="foot" id="disclaimer"></p>
+    </main>
+  </div>
+  <div id="tip" hidden></div>
+  <div id="toast" role="status" hidden></div>
   <script src="src/rules.js"></script>
   <script src="src/engine.js"></script>
   <script src="src/app.js"></script>
